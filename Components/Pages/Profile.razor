@@ -1,0 +1,29 @@
+﻿@rendermode InteractiveServer
+@page "/profile"
+@page "/profile/{Username}"
+
+<PageTitle>Profile</PageTitle>
+
+<div class="main cont-x-center">
+    <div class="content cont-y-center">
+        <div class="banner-container flex"></div>
+        <div class="profile-header flex">
+            <div class="profile-header-inner flex">
+                <div class="profile-header__info flex">
+                    <div class="profile-header__avatar-container flex"></div>
+                    <div class="profile-header__name_status-container flex-y">
+                        <div class="profile-header__name">@_profile.Nickname</div>
+                        <div class="profile-header__status">status ahahaha</div>
+                    </div>
+                </div>
+                <div class="profile-header__actions flex">
+                    <button class="profile-header__actions-button">Message</button>
+                    <button class="profile-header__actions-button" @onclick="FriendRequest">Add Friend</button>
+                </div>
+            </div>
+        </div>
+        <div class="profile-underheader-line-container">
+            <div class="profile-underheader-line"></div>
+        </div>
+    </div>
+</div>

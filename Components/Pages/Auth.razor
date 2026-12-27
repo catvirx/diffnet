@@ -1,0 +1,67 @@
+﻿@rendermode InteractiveServer
+@page "/auth"
+
+<PageTitle>Authorization</PageTitle>
+
+<div class="main cont-x-center">
+    <div class="content cont-y-center">
+        <div class="auth-interface cont-y-center">
+            <div class="auth-card-container cont-x-center">
+                <EditForm class="auth-card-inner flex-y" Model=@(_isRegister ? _registerModel : _loginModel) OnValidSubmit="@(_isRegister ? RegisterAsync : LoginAsync)">
+                    <DataAnnotationsValidator />
+                    @if (_isRegister)
+                    {
+                        <div class="auth-label_field-container flex-y">
+                            <div class="auth-label">Name (optional)</div>
+                            <div class="auth-input-container">
+                                <div class="auth-input-container-inner flex">
+                                    <InputText class="auth-input" @bind-Value="_registerModel.Nickname" placeholder="nickname" autocomplete=""/>
+                                </div>
+                                <div class="invalid-message"><ValidationMessage For="@(()=> _registerModel.Nickname)"/></div>
+                            </div>
+                        </div>    
+                    }
+                    <div class="auth-label_field-container flex-y">
+                        <div class="auth-label">Username</div>
+                        <div class="auth-input-container flex-y">
+                            <div class="auth-input-container-inner flex">
+                                @if (_isRegister)
+                                {
+                                    <InputText class="auth-input" @bind-Value=@(_registerModel.Username) placeholder="username" autocomplete="username"/>
+                                }
+                                else
+                                {
+                                    <InputText class="auth-input" @bind-Value=@(_loginModel.Username) placeholder="username" autocomplete="username"/>
+                                }
+                            </div>
+                            <div class="invalid-message"><ValidationMessage For="@(()=> _registerModel.Username)"/><ValidationMessage For="@(()=> _loginModel.Username)"/></div>
+                        </div>
+                    </div>
+                    <div class="auth-label_field-container flex-y">
+                        <div class="auth-label flex">Password</div>
+                        <div class="auth-input-container flex-y">
+                            <div class="auth-input-container-inner flex">
+                                @if (_isRegister)
+                                {
+                                    <InputText class="auth-input" @bind-Value="_registerModel.Password" placeholder="password" autocomplete="password"/>
+                                }
+                                else
+                                {
+                                    <InputText class="auth-input" @bind-Value="_loginModel.Password" placeholder="password" autocomplete="password"/>
+                                }
+                            </div>
+                            <div class="invalid-message"><ValidationMessage For="@(()=> _registerModel.Password)"/><ValidationMessage For="@(()=> _loginModel.Password)"/></div>
+                        </div>
+                    </div>
+                    <div class="auth-footer cont-x-center">
+                        <div class="register-link-container flex">
+                            <a class="register-link" @onclick="()=> _isRegister = !_isRegister">@(_isRegister ? "Login" : "Register")</a>
+                        </div>
+                        <button type="submit" class="submit-button cont-x-center">@(_isRegister ? "Register" : "Login")</button>
+                        <div class="password_reset-link-container"></div>
+                    </div>
+                </EditForm>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,94 @@
+﻿.content {
+    height: 100%;
+    width: 1000px;
+    align-items: center;
+}
+
+.banner-container {
+    height: 250px;
+    width: 100%;
+    
+    border: 1px solid var(--basic-card-color-hover);
+    border-top: none;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    
+    background-color: var(--basic-card-color);
+}
+
+
+
+
+.profile-header {
+    width: 100%;
+    padding-top: 30px;
+}
+
+.profile-header-inner {
+    width: 100%;
+    height: 120px;
+    padding-left: 50px;
+    padding-right: 50px;
+    
+    justify-content: space-between;
+}
+
+.profile-header__info {
+    height: 100%;
+    gap: 30px;
+}
+
+.profile-header__avatar-container {
+    height: 100%;
+    width: 120px;
+    
+    border: 1px solid var(--basic-card-color-hover);
+    border-radius: 20px;
+    background-color: var(--basic-card-color);
+}
+
+.profile-header__name_status-container {
+    height: 100%;
+    gap: 15px;
+    padding-top: 15px;
+}
+
+.profile-header__name {
+    font-size: 24px;
+}
+
+.profile-header__status {
+    font-size: 16px;
+    padding-bottom: 30px;
+}
+
+.profile-header__actions {
+    height: 100%;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+.profile-header__actions-button {
+    padding: 10px 30px 10px 30px;
+    
+    color: var(--basic-text-color);
+    background-color: var(--basic-card-color);
+    border-radius: 10px;
+}
+
+.profile-header__actions-button:hover {
+    background-color: var(--basic-card-color-hover);
+}
+
+.profile-underheader-line-container {
+    width: 100%;
+    padding-top: 20px;
+}
+
+.profile-underheader-line {
+    width: 100%;
+    height: 2px;
+    
+    background-color: var(--basic-card-color-hover);
+    border-radius: 20px;
+}

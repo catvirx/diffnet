@@ -1,0 +1,52 @@
+﻿.content {
+    width: 60%;
+    height: 100%;
+    gap: 50px;
+}
+
+.message-box {
+    width: 100%;
+    height: 600px;
+    
+    background-color: var(--basic-card-color);
+    border: 1px solid var(--basic-card-color-hover);
+    border-radius: 10px;
+}
+
+.message-input {
+    height: 40px;
+    padding-top: 20px;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.text-box-input {
+    height: 99%;
+    width: 95%;
+    background-color: inherit;
+    color: inherit;
+}
+
+.button-container {
+    height: 30px;
+    width: 50px;
+
+    background-color: var(--basic-card-color);
+    border: 1px solid var(--basic-card-color-hover);
+    border-radius: 10px;
+}
+
+@media (max-width: 1024px)
+{
+    .content {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px)
+{
+    .content {
+        width: 100%;
+    }
+}

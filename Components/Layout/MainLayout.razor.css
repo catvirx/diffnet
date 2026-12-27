@@ -1,0 +1,85 @@
+#blazor-error-ui {
+    color-scheme: light only;
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+    
+.main-container {
+    width: 100%;
+    height: 100%;
+}
+
+.nav-main-container {
+    width: 100%;
+    height: 60px;
+    justify-content: space-between;
+    background-color: var(--basic-header-color);
+}
+
+.content {
+    width: 100%;
+    height: calc(100vh - 60px);
+}
+
+.profile-container {
+    width: fit-content;
+    height: 100%;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.profile-container ::deep .profile-icon {
+    height: 100%;
+    align-items: center;
+    
+    font-size: 40px;
+    color: var(--basic-fg-color);
+}
+
+.nav-central-container {
+    width: 800px;
+    gap: 30px;
+}
+
+.messenger-container {
+    width: fit-content;
+    height: 100%;
+    align-items: center;
+}
+
+.messenger-container ::deep .messenger-icon {
+    height: 100%;
+    align-items: center;
+    
+    font-size: 40px;
+    color: var(--basic-fg-color);
+}
+
+.friends-container {
+    width: fit-content;
+    height: 100%;
+    align-items: center;
+}
+
+.friends-container ::deep .friends-icon {
+    height: 100%;
+    align-items: center;
+    
+    font-size: 43px;
+    color: var(--basic-fg-color);
+}

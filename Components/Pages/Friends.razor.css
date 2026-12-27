@@ -1,0 +1,70 @@
+﻿.content {
+    height: 100%;
+    width: 800px;
+}
+
+.friendship-tabs-container {
+    padding-top: 50px;
+    width: 100%;
+}
+
+.friendship-tabs-inner {
+    width: 100%;
+    height: 80px;
+    align-items: center;
+    gap: 20px;
+    
+    border: 2px solid var(--secondary-card-color);
+    border-radius: 12px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    
+    background-color: var(--basic-card-color);
+}
+
+.friendship-tab {
+    width: 100px;
+    height: 100%;
+    align-items: center;
+    
+    font-size: inherit;
+    background-color: inherit;
+}
+
+.inh {
+    color: inherit;
+}
+
+.friendship-tab:hover {
+    background-color: var(--basic-card-color-hover);
+}
+
+.tab-active {
+    color: var(--basic-fg-color);
+    border-bottom: 2px solid;
+    border-color: var(--basic-fg-color);
+    position: relative;
+    margin-bottom: -2px;
+    z-index: 1;
+}
+
+.friend__actions__button {
+    padding: 8px 15px 8px 15px;
+    
+    color: var(--basic-text-color);
+    border-radius: 10px;
+}
+
+.message {
+    background-color: rgb(106 191 64 / 75%);
+}
+.message:hover {
+    background-color: var(--basic-fg-color-hover);
+}
+
+.delete {
+    background-color: var(--basic-card-color);
+}
+.delete:hover {
+    background-color: var(--basic-card-color-hover);
+}

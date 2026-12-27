@@ -1,0 +1,50 @@
+﻿@rendermode InteractiveServer
+@page "/friends"
+@using Diffnet.Components.Friends
+<PageTitle>Friends</PageTitle>
+
+<div class="main cont-x-center">
+    <div class="content flex-y">
+        <div class="friendship-tabs-container flex">
+            <div class="friendship-tabs-inner cont-x-center">
+                <button class="friendship-tab @(_activeTab == FriendTab.Friends ? "tab-active" : "inh")
+                    cont-x-center" @onclick="() => _activeTab = FriendTab.Friends">Friends</button>
+                <button class="friendship-tab @(_activeTab == FriendTab.Requests ? "tab-active" : "inh") 
+                    cont-x-center" @onclick="() => _activeTab = FriendTab.Requests">Requests</button>
+                <button class="friendship-tab @(_activeTab == FriendTab.Sent ? "tab-active" : "inh") 
+                    cont-x-center" @onclick="() => _activeTab = FriendTab.Sent">Sent</button>
+                <button class="friendship-tab @(_activeTab == FriendTab.Follows ? "tab-active" : "inh") 
+                    cont-x-center" @onclick="() => _activeTab = FriendTab.Follows">Follows</button>
+            </div>
+        </div>
+        @if (_currentUser is not null)
+        {
+            @switch (_activeTab)
+            {
+                case FriendTab.Friends:
+                    <FriendList UserId="_currentUser.Id" Items="_friends" Context="friendship">
+                        <ActionsTemplate>
+                            <button class="friend__actions__button flex message">Message</button>
+                            <button class="friend__actions__button flex delete" @onclick="() => DeleteFriend(friendship.Id, _friends)">Delete Friend</button>
+                        </ActionsTemplate>
+                    </FriendList>
+                    break;
+                case FriendTab.Requests:
+                    <FriendList UserId="_currentUser.Id" Items="_requests" Context="friendship">
+                        <ActionsTemplate>
+                            <button class="friend__actions__button flex message" @onclick="() => AcceptFriend(friendship.Id)">Accept</button>
+                            <button class="friend__actions__button flex delete" @onclick="() => DeleteFriend(friendship.Id, _requests)">Reject</button>
+                        </ActionsTemplate>
+                    </FriendList>
+                    break;
+                case FriendTab.Sent:
+                    <FriendList UserId="_currentUser.Id" Items="_sent" Context="friendship">
+                        <ActionsTemplate>
+                            <button class="friend__actions__button flex delete" @onclick="() => DeleteFriend(friendship.Id, _sent)">Cancel</button>
+                        </ActionsTemplate>
+                    </FriendList>
+                    break;
+            }
+        }
+    </div>
+</div>

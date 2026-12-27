@@ -1,0 +1,17 @@
+﻿@using System.Globalization
+@using Diffnet.Models
+
+<div class="message-box cont-y-center">
+    <div class="message-box-inner flex">
+        @foreach (Message msg in _messages)
+        {
+            <div @key="msg.Id" class="message-item cont-y-center">
+                <div class="message-header flex">
+                    <div class="sender-name">@msg.Sender.Profile.Nickname</div>
+                    <div class="sent-at flex">@msg.CreatedAt.ToLocalTime().ToString("HH:mm", CultureInfo.CurrentCulture)</div>
+                </div>
+                <div class="text-container flex">@msg.Text</div>
+            </div>
+        }
+    </div>    
+</div>

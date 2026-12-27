@@ -1,0 +1,152 @@
+:root {
+    --font-family-primary: 'Inter', sans-serif;
+    --basic-header-color: #19191a;
+    --basic-bg-color: #252527;
+    --content-bg-color: #323234;
+    --basic-fg-color-hover: #88cc66;
+    --basic-card-color: #37373a;
+    --secondary-card-color: #19191a;
+    --basic-card-color-hover: #454549;
+    --basic-fg-color: #6abf40;
+    --basic-text-color: #e1e1e1;
+    --secondary-text-color: #b1b1b1;
+    --basic-error-color: #cc3333;
+    --basic-white: #dadada;
+}
+
+* {
+    border: 0;
+    margin: 0;
+    min-width: 0;
+    padding: 0;
+}
+
+*,
+:after,
+:before {
+    box-sizing: border-box;
+}
+
+:active,
+:focus,
+a:active,
+a:focus {
+    outline: none;
+}
+
+a,
+a:visited {
+    text-decoration: none;
+    color: var(--basic-fg-color);
+}
+
+p a,
+p a:visited {
+    text-decoration: underline;
+}
+
+@media (any-hover: hover) {
+    a:hover {
+        text-decoration: none;
+        color: var(--basic-fg-color-hover);
+    }
+}
+
+p {
+    text-wrap: pretty;
+}
+
+aside,
+footer,
+header,
+nav {
+    display: block;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+input::-ms-clear {
+    display: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+button::-moz-focus-inner {
+    border: 0;
+    padding: 0;
+}
+
+ul li {
+    list-style: none;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+    object-fit: cover;
+    vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit;
+    text-wrap: balance;
+}
+
+body {
+    background: var(--basic-bg-color);
+    color: var(--basic-text-color);
+    font-family: var(--font-family-primary), serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+::selection {
+    background-color: var(--basic-fg-color);
+    color: var(--basic-text-color);
+}
+
+.cont-x-center {
+    display: flex;
+    justify-content: center;
+}
+
+.cont-y-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-y {
+    display: flex;
+    flex-direction: column;
+}

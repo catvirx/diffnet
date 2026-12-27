@@ -1,0 +1,23 @@
+﻿@using Diffnet.Models
+
+<div class="friends-list flex-y">
+    @foreach (Friendship item in Items)
+    {
+        var friend = item.SenderId == UserId ? item.Receiver : item.Sender;
+        <div class="friend-item flex">
+            <div class="friend__info flex">
+                <div class="friend__info-avatar-container cont-x-center">
+                    <div class="friend__info-avatar flex"></div>
+                </div>
+                <div class="friend__info__namestatus-container flex-y">
+                    <div class="friend__info-nickname flex">@friend.Nickname</div>
+                    <div class="friend__info-status flex">status</div>
+                </div>
+            </div>
+    
+            <div class="friend__actions flex">
+                @ActionsTemplate?.Invoke(item)
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,61 @@
+﻿.message-input {
+    max-height: 150px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.text-box {
+    min-height: 50px;
+    max-height: 150px;
+    width: 100%;
+    resize: none;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    background-color: var(--secondary-card-color);
+    border: 1px solid var(--secondary-card-color);
+    border-radius: 10px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+.text-box ::deep .text-box-input {
+    resize: none;
+    field-sizing: content;
+    line-height: 20px;
+    min-height: 50px;
+    max-height: 150px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 15px;
+    width: 97%;
+    background-color: transparent;
+    color: inherit;
+}
+
+.button-container {
+    padding-right: 15px;
+    padding-bottom: 12px;
+}
+
+.button-container button {
+    height: 30px;
+    width: 26px;
+    
+    background-color: transparent;
+    color: var(--basic-fg-color);
+    font-size: 26px;
+}
+
+.button-container button .fill-icon {
+    display: none;
+}
+
+.button-container button:hover .regular-icon {
+    display: none;
+}
+
+.button-container button:hover .fill-icon {
+    display: block;
+}
+

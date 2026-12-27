@@ -1,0 +1,38 @@
+﻿@using Microsoft.AspNetCore.Components.Authorization
+@inherits LayoutComponentBase
+
+<div class="main-container flex-y">
+    <div class="nav-main-container flex">
+        <MainPage />
+        <div class="nav-central-container flex">
+            <div class="messenger-container cont-x-center">
+                <NavLink href="/" class="messenger-icon cont-x-center"><i class="ph ph-chat-circle"></i></NavLink>
+            </div>
+            
+            <div class="friends-container cont-x-center">
+                <NavLink href="/friends" class="friends-icon cont-x-center"><i class="ph ph-users"></i></NavLink>
+            </div>
+        </div>
+        <AuthorizeView>
+            <NotAuthorized>
+                <div class="profile-container cont-x-center">
+                    <NavLink href="/auth" class="profile-icon cont-x-center"><i class="ph-fill ph-user-circle"></i></NavLink>
+                </div>
+            </NotAuthorized>
+            <Authorized>
+                <div class="profile-container cont-x-center">
+                    <NavLink href="/profile" class="profile-icon cont-x-center"><i class="ph-fill ph-user-circle"></i></NavLink>
+                </div>
+            </Authorized>
+        </AuthorizeView>
+    </div>    
+    <div class="content flex">
+        @Body
+    </div>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
